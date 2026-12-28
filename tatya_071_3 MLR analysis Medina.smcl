@@ -1,0 +1,215 @@
+{smcl}
+{com}{sf}{ul off}{txt}{.-}
+      name:  {res}<unnamed>
+       {txt}log:  {res}C:\Users\Adina Bankier-Karp\OneDrive\Documents\2 Work\1 Independent Research\2025 Israeli Haredi paper Nechumi\Data\tatya_071_3 MLR analysis Medina.smcl
+  {txt}log type:  {res}smcl
+ {txt}opened on:  {res}25 Sep 2025, 22:37:03
+{txt}
+{com}.         
+.         *Mlogit Conceptions of Medina 2025.09.18
+.         mlogit medina c.respage ib1.respsex ib1.respincome, baseoutcome(1) rrr vce(robust)      
+
+{res}{txt}Iteration 0:{space 3}log pseudolikelihood = {res:-1128.4584}  
+Iteration 1:{space 3}log pseudolikelihood = {res:-1105.8141}  
+Iteration 2:{space 3}log pseudolikelihood = {res:-1105.7466}  
+Iteration 3:{space 3}log pseudolikelihood = {res:-1105.7466}  
+{res}
+{txt}{col 1}Multinomial logistic regression{col 57}{lalign 13:Number of obs}{col 70} = {res}{ralign 6:1,245}
+{txt}{col 57}{lalign 13:Wald chi2({res:12})}{col 70} = {res}{ralign 6:43.15}
+{txt}{col 57}{lalign 13:Prob > chi2}{col 70} = {res}{ralign 6:0.0000}
+{txt}{col 1}{lalign 20:Log pseudolikelihood}{col 21} = {res}{ralign 10:-1105.7466}{txt}{col 57}{lalign 13:Pseudo R2}{col 70} = {res}{ralign 6:0.0201}
+
+{txt}{hline 33}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 34}{c |}{col 46}    Robust
+{col 1}                          medina{col 34}{c |}        RRR{col 46}   std. err.{col 58}      z{col 66}   P>|z|{col 74}     [95% con{col 87}f. interval]
+{hline 33}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}{res}Exile___among_Jews__continued_or{col 34}{txt}{c |}  (base outcome)
+{hline 33}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}The_end_of_the_exile             {txt}{c |}
+{space 25}respage {c |}{col 34}{res}{space 2} 1.017537{col 46}{space 2} .0080987{col 57}{space 1}    2.18{col 66}{space 3}0.029{col 74}{space 4} 1.001787{col 87}{space 3} 1.033535
+{txt}{space 32} {c |}
+{space 25}respsex {c |}
+{space 25}female  {c |}{col 34}{res}{space 2} .9150568{col 46}{space 2} .1857742{col 57}{space 1}   -0.44{col 66}{space 3}0.662{col 74}{space 4} .6146639{col 87}{space 3} 1.362255
+{txt}{space 32} {c |}
+{space 22}respincome {c |}
+{space 18}Below average  {c |}{col 34}{res}{space 2} 1.620516{col 46}{space 2} .5690935{col 57}{space 1}    1.37{col 66}{space 3}0.169{col 74}{space 4} .8141943{col 87}{space 3} 3.225364
+{txt}{space 17}Around average  {c |}{col 34}{res}{space 2}  .942444{col 46}{space 2} .3414485{col 57}{space 1}   -0.16{col 66}{space 3}0.870{col 74}{space 4} .4633021{col 87}{space 3} 1.917109
+{txt}{space 18}Above average  {c |}{col 34}{res}{space 2} 1.426922{col 46}{space 2} .5045298{col 57}{space 1}    1.01{col 66}{space 3}0.315{col 74}{space 4} .7135642{col 87}{space 3} 2.853431
+{txt}{space 13}Well above average  {c |}{col 34}{res}{space 2} 1.948717{col 46}{space 2} .7582637{col 57}{space 1}    1.71{col 66}{space 3}0.086{col 74}{space 4} .9089463{col 87}{space 3}  4.17791
+{txt}{space 32} {c |}
+{space 27}_cons {c |}{col 34}{res}{space 2} .0720587{col 46}{space 2} .0288273{col 57}{space 1}   -6.57{col 66}{space 3}0.000{col 74}{space 4} .0328973{col 87}{space 3} .1578383
+{txt}{hline 33}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}The_beginning_of_the_redemption  {txt}{c |}
+{space 25}respage {c |}{col 34}{res}{space 2} 1.022052{col 46}{space 2} .0052682{col 57}{space 1}    4.23{col 66}{space 3}0.000{col 74}{space 4} 1.011779{col 87}{space 3}  1.03243
+{txt}{space 32} {c |}
+{space 25}respsex {c |}
+{space 25}female  {c |}{col 34}{res}{space 2}  .922454{col 46}{space 2} .1206193{col 57}{space 1}   -0.62{col 66}{space 3}0.537{col 74}{space 4} .7139082{col 87}{space 3}  1.19192
+{txt}{space 32} {c |}
+{space 22}respincome {c |}
+{space 18}Below average  {c |}{col 34}{res}{space 2} 1.488157{col 46}{space 2} .3537869{col 57}{space 1}    1.67{col 66}{space 3}0.094{col 74}{space 4} .9338744{col 87}{space 3} 2.371423
+{txt}{space 17}Around average  {c |}{col 34}{res}{space 2} 1.130173{col 46}{space 2} .2637337{col 57}{space 1}    0.52{col 66}{space 3}0.600{col 74}{space 4} .7153379{col 87}{space 3} 1.785578
+{txt}{space 18}Above average  {c |}{col 34}{res}{space 2} 2.003226{col 46}{space 2} .4545514{col 57}{space 1}    3.06{col 66}{space 3}0.002{col 74}{space 4} 1.284057{col 87}{space 3} 3.125186
+{txt}{space 13}Well above average  {c |}{col 34}{res}{space 2} 1.766067{col 46}{space 2} .4785339{col 57}{space 1}    2.10{col 66}{space 3}0.036{col 74}{space 4} 1.038402{col 87}{space 3} 3.003647
+{txt}{space 32} {c |}
+{space 27}_cons {c |}{col 34}{res}{space 2} .1697867{col 46}{space 2} .0459979{col 57}{space 1}   -6.55{col 66}{space 3}0.000{col 74}{space 4} .0998389{col 87}{space 3} .2887404
+{txt}{hline 33}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{p 0 6 2}Note: {bf:_cons} estimates baseline relative risk{txt} for each outcome{txt}.{p_end}
+
+{com}.         mlogit medina c.respage ib1.respsex ib1.respincome ib1.occupation c.norm_axis, baseoutcome(1) rrr vce(robust)
+
+{res}{txt}Iteration 0:{space 3}log pseudolikelihood = {res:-1116.8702}  
+Iteration 1:{space 3}log pseudolikelihood = {res:-1055.7902}  
+Iteration 2:{space 3}log pseudolikelihood = {res:-1055.2422}  
+Iteration 3:{space 3}log pseudolikelihood = {res:-1055.2415}  
+Iteration 4:{space 3}log pseudolikelihood = {res:-1055.2415}  
+{res}
+{txt}{col 1}Multinomial logistic regression{col 57}{lalign 13:Number of obs}{col 70} = {res}{ralign 6:1,228}
+{txt}{col 57}{lalign 13:Wald chi2({res:20})}{col 70} = {res}{ralign 6:108.75}
+{txt}{col 57}{lalign 13:Prob > chi2}{col 70} = {res}{ralign 6:0.0000}
+{txt}{col 1}{lalign 20:Log pseudolikelihood}{col 21} = {res}{ralign 10:-1055.2415}{txt}{col 57}{lalign 13:Pseudo R2}{col 70} = {res}{ralign 6:0.0552}
+
+{txt}{hline 42}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 43}{c |}{col 55}    Robust
+{col 1}                                   medina{col 43}{c |}        RRR{col 55}   std. err.{col 67}      z{col 75}   P>|z|{col 83}     [95% con{col 96}f. interval]
+{hline 42}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}{res}Exile___among_Jews__continued_or         {col 43}{txt}{c |}  (base outcome)
+{hline 42}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}The_end_of_the_exile                      {txt}{c |}
+{space 34}respage {c |}{col 43}{res}{space 2} 1.029879{col 55}{space 2} .0090753{col 66}{space 1}    3.34{col 75}{space 3}0.001{col 83}{space 4} 1.012244{col 96}{space 3}  1.04782
+{txt}{space 41} {c |}
+{space 34}respsex {c |}
+{space 34}female  {c |}{col 43}{res}{space 2} 1.067885{col 55}{space 2} .2271941{col 66}{space 1}    0.31{col 75}{space 3}0.758{col 83}{space 4} .7037686{col 96}{space 3} 1.620387
+{txt}{space 41} {c |}
+{space 31}respincome {c |}
+{space 27}Below average  {c |}{col 43}{res}{space 2} 1.493102{col 55}{space 2} .5332548{col 66}{space 1}    1.12{col 75}{space 3}0.262{col 83}{space 4} .7414578{col 96}{space 3} 3.006715
+{txt}{space 26}Around average  {c |}{col 43}{res}{space 2} .8051215{col 55}{space 2} .3016303{col 66}{space 1}   -0.58{col 75}{space 3}0.563{col 83}{space 4} .3863383{col 96}{space 3} 1.677858
+{txt}{space 27}Above average  {c |}{col 43}{res}{space 2} 1.284979{col 55}{space 2} .4794732{col 66}{space 1}    0.67{col 75}{space 3}0.502{col 83}{space 4} .6184167{col 96}{space 3} 2.669997
+{txt}{space 22}Well above average  {c |}{col 43}{res}{space 2} 1.499326{col 55}{space 2} .6110078{col 66}{space 1}    0.99{col 75}{space 3}0.320{col 83}{space 4} .6745486{col 96}{space 3} 3.332569
+{txt}{space 41} {c |}
+{space 31}occupation {c |}
+Moderately immersed (Retired/Unemployed)  {c |}{col 43}{res}{space 2} .2423682{col 55}{space 2} .1148227{col 66}{space 1}   -2.99{col 75}{space 3}0.003{col 83}{space 4} .0957671{col 96}{space 3} .6133875
+{txt}{space 2}More immersed (Employed/Self-employed)  {c |}{col 43}{res}{space 2} .5595676{col 55}{space 2} .1521595{col 66}{space 1}   -2.14{col 75}{space 3}0.033{col 83}{space 4} .3283908{col 96}{space 3} .9534855
+{txt}Most immersed (Soldier/National Service)  {c |}{col 43}{res}{space 2} .7428033{col 55}{space 2} .5038727{col 66}{space 1}   -0.44{col 75}{space 3}0.661{col 83}{space 4} .1965488{col 96}{space 3} 2.807225
+{txt}{space 41} {c |}
+{space 32}norm_axis {c |}{col 43}{res}{space 2} .7723789{col 55}{space 2} .0482447{col 66}{space 1}   -4.13{col 75}{space 3}0.000{col 83}{space 4}   .68338{col 96}{space 3} .8729684
+{txt}{space 36}_cons {c |}{col 43}{res}{space 2} .2431321{col 55}{space 2} .1118289{col 66}{space 1}   -3.07{col 75}{space 3}0.002{col 83}{space 4} .0987032{col 96}{space 3} .5988989
+{txt}{hline 42}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}The_beginning_of_the_redemption           {txt}{c |}
+{space 34}respage {c |}{col 43}{res}{space 2} 1.024561{col 55}{space 2} .0060754{col 66}{space 1}    4.09{col 75}{space 3}0.000{col 83}{space 4} 1.012722{col 96}{space 3} 1.036538
+{txt}{space 41} {c |}
+{space 34}respsex {c |}
+{space 34}female  {c |}{col 43}{res}{space 2} .9516858{col 55}{space 2} .1334416{col 66}{space 1}   -0.35{col 75}{space 3}0.724{col 83}{space 4} .7230054{col 96}{space 3} 1.252696
+{txt}{space 41} {c |}
+{space 31}respincome {c |}
+{space 27}Below average  {c |}{col 43}{res}{space 2} 1.378131{col 55}{space 2} .3457518{col 66}{space 1}    1.28{col 75}{space 3}0.201{col 83}{space 4} .8428248{col 96}{space 3} 2.253429
+{txt}{space 26}Around average  {c |}{col 43}{res}{space 2} 1.017809{col 55}{space 2} .2535041{col 66}{space 1}    0.07{col 75}{space 3}0.943{col 83}{space 4} .6246815{col 96}{space 3} 1.658341
+{txt}{space 27}Above average  {c |}{col 43}{res}{space 2} 1.818424{col 55}{space 2} .4439468{col 66}{space 1}    2.45{col 75}{space 3}0.014{col 83}{space 4} 1.126897{col 96}{space 3}  2.93431
+{txt}{space 22}Well above average  {c |}{col 43}{res}{space 2} 1.352677{col 55}{space 2} .3918178{col 66}{space 1}    1.04{col 75}{space 3}0.297{col 83}{space 4} .7667153{col 96}{space 3} 2.386459
+{txt}{space 41} {c |}
+{space 31}occupation {c |}
+Moderately immersed (Retired/Unemployed)  {c |}{col 43}{res}{space 2} .8394904{col 55}{space 2} .2560402{col 66}{space 1}   -0.57{col 75}{space 3}0.566{col 83}{space 4} .4617465{col 96}{space 3} 1.526257
+{txt}{space 2}More immersed (Employed/Self-employed)  {c |}{col 43}{res}{space 2} .9083414{col 55}{space 2} .1737146{col 66}{space 1}   -0.50{col 75}{space 3}0.615{col 83}{space 4}  .624399{col 96}{space 3} 1.321405
+{txt}Most immersed (Soldier/National Service)  {c |}{col 43}{res}{space 2} 1.436361{col 55}{space 2} .6137697{col 66}{space 1}    0.85{col 75}{space 3}0.397{col 83}{space 4} .6216378{col 96}{space 3} 3.318864
+{txt}{space 41} {c |}
+{space 32}norm_axis {c |}{col 43}{res}{space 2} .7175083{col 55}{space 2}  .030708{col 66}{space 1}   -7.76{col 75}{space 3}0.000{col 83}{space 4} .6597768{col 96}{space 3} .7802913
+{txt}{space 36}_cons {c |}{col 43}{res}{space 2} .7186229{col 55}{space 2}  .239093{col 66}{space 1}   -0.99{col 75}{space 3}0.321{col 83}{space 4} .3743672{col 96}{space 3} 1.379445
+{txt}{hline 42}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{p 0 6 2}Note: {bf:_cons} estimates baseline relative risk{txt} for each outcome{txt}.{p_end}
+
+{com}.         mlogit medina c.respage ib1.respsex ib1.respincome ib1.occupation c.norm_axis ib1.migzar c.halakha_axis ib1.polview3cat, baseoutcome(1) rrr vce(robust)
+
+{res}{txt}Iteration 0:{space 3}log pseudolikelihood = {res:-900.82757}  
+Iteration 1:{space 3}log pseudolikelihood = {res:-746.00999}  
+Iteration 2:{space 3}log pseudolikelihood = {res:-741.17987}  
+Iteration 3:{space 3}log pseudolikelihood = {res:-739.39837}  
+Iteration 4:{space 3}log pseudolikelihood = {res:-739.38912}  
+Iteration 5:{space 3}log pseudolikelihood = {res:-739.38912}  
+{res}
+{txt}{col 1}Multinomial logistic regression{col 57}{lalign 13:Number of obs}{col 70} = {res}{ralign 6:998}
+{txt}{col 57}{lalign 13:Wald chi2({res:34})}{col 70} = {res}{ralign 6:187.08}
+{txt}{col 57}{lalign 13:Prob > chi2}{col 70} = {res}{ralign 6:0.0000}
+{txt}{col 1}{lalign 20:Log pseudolikelihood}{col 21} = {res}{ralign 10:-739.38912}{txt}{col 57}{lalign 13:Pseudo R2}{col 70} = {res}{ralign 6:0.1792}
+
+{txt}{hline 42}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 43}{c |}{col 55}    Robust
+{col 1}                                   medina{col 43}{c |}        RRR{col 55}   std. err.{col 67}      z{col 75}   P>|z|{col 83}     [95% con{col 96}f. interval]
+{hline 42}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}{res}Exile___among_Jews__continued_or         {col 43}{txt}{c |}  (base outcome)
+{hline 42}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}The_end_of_the_exile                      {txt}{c |}
+{space 34}respage {c |}{col 43}{res}{space 2} 1.029135{col 55}{space 2} .0107709{col 66}{space 1}    2.74{col 75}{space 3}0.006{col 83}{space 4} 1.008239{col 96}{space 3} 1.050464
+{txt}{space 41} {c |}
+{space 34}respsex {c |}
+{space 34}female  {c |}{col 43}{res}{space 2} 1.057091{col 55}{space 2}  .257782{col 66}{space 1}    0.23{col 75}{space 3}0.820{col 83}{space 4} .6554487{col 96}{space 3}  1.70485
+{txt}{space 41} {c |}
+{space 31}respincome {c |}
+{space 27}Below average  {c |}{col 43}{res}{space 2} 1.321812{col 55}{space 2} .5315629{col 66}{space 1}    0.69{col 75}{space 3}0.488{col 83}{space 4} .6009822{col 96}{space 3}  2.90722
+{txt}{space 26}Around average  {c |}{col 43}{res}{space 2} .7864338{col 55}{space 2} .3258867{col 66}{space 1}   -0.58{col 75}{space 3}0.562{col 83}{space 4} .3490894{col 96}{space 3}  1.77169
+{txt}{space 27}Above average  {c |}{col 43}{res}{space 2} 1.308863{col 55}{space 2} .5323527{col 66}{space 1}    0.66{col 75}{space 3}0.508{col 83}{space 4}  .589774{col 96}{space 3} 2.904709
+{txt}{space 22}Well above average  {c |}{col 43}{res}{space 2} 1.672809{col 55}{space 2} .7532852{col 66}{space 1}    1.14{col 75}{space 3}0.253{col 83}{space 4} .6920549{col 96}{space 3} 4.043452
+{txt}{space 41} {c |}
+{space 31}occupation {c |}
+Moderately immersed (Retired/Unemployed)  {c |}{col 43}{res}{space 2} .2156511{col 55}{space 2} .1278878{col 66}{space 1}   -2.59{col 75}{space 3}0.010{col 83}{space 4} .0674471{col 96}{space 3} .6895098
+{txt}{space 2}More immersed (Employed/Self-employed)  {c |}{col 43}{res}{space 2} .5143449{col 55}{space 2} .1609482{col 66}{space 1}   -2.12{col 75}{space 3}0.034{col 83}{space 4} .2785463{col 96}{space 3} .9497547
+{txt}Most immersed (Soldier/National Service)  {c |}{col 43}{res}{space 2} .6912652{col 55}{space 2} .5512417{col 66}{space 1}   -0.46{col 75}{space 3}0.643{col 83}{space 4} .1448317{col 96}{space 3} 3.299331
+{txt}{space 41} {c |}
+{space 32}norm_axis {c |}{col 43}{res}{space 2} .8338724{col 55}{space 2} .0748764{col 66}{space 1}   -2.02{col 75}{space 3}0.043{col 83}{space 4} .6993058{col 96}{space 3} .9943334
+{txt}{space 41} {c |}
+{space 35}migzar {c |}
+{space 30}Lithuanian  {c |}{col 43}{res}{space 2} 1.460592{col 55}{space 2} .5813378{col 66}{space 1}    0.95{col 75}{space 3}0.341{col 83}{space 4} .6694803{col 96}{space 3} 3.186545
+{txt}{space 32}Sefardic  {c |}{col 43}{res}{space 2} 2.646568{col 55}{space 2} .9822165{col 66}{space 1}    2.62{col 75}{space 3}0.009{col 83}{space 4} 1.278727{col 96}{space 3} 5.477572
+{txt}{space 34}Chabad  {c |}{col 43}{res}{space 2} 1.675251{col 55}{space 2}  .906321{col 66}{space 1}    0.95{col 75}{space 3}0.340{col 83}{space 4} .5801957{col 96}{space 3}   4.8371
+{txt}{space 34}Hardal  {c |}{col 43}{res}{space 2} 10.39217{col 55}{space 2} 6.588245{col 66}{space 1}    3.69{col 75}{space 3}0.000{col 83}{space 4}  2.99969{col 96}{space 3} 36.00278
+{txt}{space 41} {c |}
+{space 29}halakha_axis {c |}{col 43}{res}{space 2} 1.173102{col 55}{space 2} .1273865{col 66}{space 1}    1.47{col 75}{space 3}0.142{col 83}{space 4} .9482091{col 96}{space 3} 1.451334
+{txt}{space 41} {c |}
+{space 30}polview3cat {c |}
+{space 34}center  {c |}{col 43}{res}{space 2} .7778859{col 55}{space 2} .3582859{col 66}{space 1}   -0.55{col 75}{space 3}0.586{col 83}{space 4}    .3154{col 96}{space 3} 1.918537
+{txt}{space 36}left  {c |}{col 43}{res}{space 2}  2.40856{col 55}{space 2}  1.03893{col 66}{space 1}    2.04{col 75}{space 3}0.042{col 83}{space 4} 1.034172{col 96}{space 3} 5.609476
+{txt}{space 41} {c |}
+{space 36}_cons {c |}{col 43}{res}{space 2} .0634272{col 55}{space 2} .0514786{col 66}{space 1}   -3.40{col 75}{space 3}0.001{col 83}{space 4} .0129248{col 96}{space 3} .3112616
+{txt}{hline 42}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}The_beginning_of_the_redemption           {txt}{c |}
+{space 34}respage {c |}{col 43}{res}{space 2} 1.021035{col 55}{space 2} .0086339{col 66}{space 1}    2.46{col 75}{space 3}0.014{col 83}{space 4} 1.004252{col 96}{space 3} 1.038098
+{txt}{space 41} {c |}
+{space 34}respsex {c |}
+{space 34}female  {c |}{col 43}{res}{space 2}  .958498{col 55}{space 2} .1781739{col 66}{space 1}   -0.23{col 75}{space 3}0.820{col 83}{space 4} .6658286{col 96}{space 3} 1.379812
+{txt}{space 41} {c |}
+{space 31}respincome {c |}
+{space 27}Below average  {c |}{col 43}{res}{space 2} 1.204331{col 55}{space 2} .3698438{col 66}{space 1}    0.61{col 75}{space 3}0.545{col 83}{space 4} .6596998{col 96}{space 3} 2.198596
+{txt}{space 26}Around average  {c |}{col 43}{res}{space 2} .9464439{col 55}{space 2} .2897024{col 66}{space 1}   -0.18{col 75}{space 3}0.857{col 83}{space 4} .5194524{col 96}{space 3} 1.724424
+{txt}{space 27}Above average  {c |}{col 43}{res}{space 2} 1.488383{col 55}{space 2} .4550794{col 66}{space 1}    1.30{col 75}{space 3}0.193{col 83}{space 4}  .817441{col 96}{space 3} 2.710025
+{txt}{space 22}Well above average  {c |}{col 43}{res}{space 2}  1.23402{col 55}{space 2} .4748362{col 66}{space 1}    0.55{col 75}{space 3}0.585{col 83}{space 4} .5804838{col 96}{space 3} 2.623339
+{txt}{space 41} {c |}
+{space 31}occupation {c |}
+Moderately immersed (Retired/Unemployed)  {c |}{col 43}{res}{space 2} .9346768{col 55}{space 2} .3893539{col 66}{space 1}   -0.16{col 75}{space 3}0.871{col 83}{space 4} .4131241{col 96}{space 3} 2.114669
+{txt}{space 2}More immersed (Employed/Self-employed)  {c |}{col 43}{res}{space 2} .7786738{col 55}{space 2}  .186982{col 66}{space 1}   -1.04{col 75}{space 3}0.298{col 83}{space 4} .4863597{col 96}{space 3} 1.246676
+{txt}Most immersed (Soldier/National Service)  {c |}{col 43}{res}{space 2}  .836725{col 55}{space 2} .4643248{col 66}{space 1}   -0.32{col 75}{space 3}0.748{col 83}{space 4} .2819839{col 96}{space 3} 2.482796
+{txt}{space 41} {c |}
+{space 32}norm_axis {c |}{col 43}{res}{space 2} .7336117{col 55}{space 2} .0508625{col 66}{space 1}   -4.47{col 75}{space 3}0.000{col 83}{space 4} .6403996{col 96}{space 3}  .840391
+{txt}{space 41} {c |}
+{space 35}migzar {c |}
+{space 30}Lithuanian  {c |}{col 43}{res}{space 2} 1.084928{col 55}{space 2}  .314557{col 66}{space 1}    0.28{col 75}{space 3}0.779{col 83}{space 4} .6146231{col 96}{space 3} 1.915106
+{txt}{space 32}Sefardic  {c |}{col 43}{res}{space 2} 3.218114{col 55}{space 2} .8202649{col 66}{space 1}    4.59{col 75}{space 3}0.000{col 83}{space 4} 1.952714{col 96}{space 3} 5.303519
+{txt}{space 34}Chabad  {c |}{col 43}{res}{space 2} 1.004334{col 55}{space 2} .4398989{col 66}{space 1}    0.01{col 75}{space 3}0.992{col 83}{space 4}  .425649{col 96}{space 3} 2.369763
+{txt}{space 34}Hardal  {c |}{col 43}{res}{space 2} 69.32393{col 55}{space 2}  32.4378{col 66}{space 1}    9.06{col 75}{space 3}0.000{col 83}{space 4} 27.70716{col 96}{space 3}   173.45
+{txt}{space 41} {c |}
+{space 29}halakha_axis {c |}{col 43}{res}{space 2} 1.095089{col 55}{space 2} .0873251{col 66}{space 1}    1.14{col 75}{space 3}0.255{col 83}{space 4} .9366399{col 96}{space 3} 1.280343
+{txt}{space 41} {c |}
+{space 30}polview3cat {c |}
+{space 34}center  {c |}{col 43}{res}{space 2}  .552021{col 55}{space 2} .1939267{col 66}{space 1}   -1.69{col 75}{space 3}0.091{col 83}{space 4} .2772847{col 96}{space 3} 1.098969
+{txt}{space 36}left  {c |}{col 43}{res}{space 2} .6537735{col 55}{space 2} .3608941{col 66}{space 1}   -0.77{col 75}{space 3}0.441{col 83}{space 4} .2215898{col 96}{space 3} 1.928879
+{txt}{space 41} {c |}
+{space 36}_cons {c |}{col 43}{res}{space 2} .2638605{col 55}{space 2} .1686218{col 66}{space 1}   -2.08{col 75}{space 3}0.037{col 83}{space 4} .0754064{col 96}{space 3}  .923295
+{txt}{hline 42}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{p 0 6 2}Note: {bf:_cons} estimates baseline relative risk{txt} for each outcome{txt}.{p_end}
+
+{com}.                 
+.         log close
+      {txt}name:  {res}<unnamed>
+       {txt}log:  {res}C:\Users\Adina Bankier-Karp\OneDrive\Documents\2 Work\1 Independent Research\2025 Israeli Haredi paper Nechumi\Data\tatya_071_3 MLR analysis Medina.smcl
+  {txt}log type:  {res}smcl
+ {txt}closed on:  {res}25 Sep 2025, 22:37:03
+{txt}{.-}
+{smcl}
+{txt}{sf}{ul off}
